@@ -1,7 +1,4 @@
-# Hi, I'm Ana <img src="https://media.giphy.com/media/hvRJCLFzcasrR4ia7z/giphy.gif" width="30px"/>
-
-### 👩‍💻 My Skills
-[![My Skills](https://go-skill-icons.vercel.app/api/icons?i=express,java,fastapi,aws,nextjs,react,vue,angular,tailwind,reactnative,flutter,docker)](https://skillicons.dev)
+# Hi, I'm Ana
 
 ### 📲 Contact me
 <div class="display:flex">
